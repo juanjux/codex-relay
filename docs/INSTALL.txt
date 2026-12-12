@@ -1,0 +1,38 @@
+Codex Relay 0.1.4 - example installation
+
+All names and addresses in this guide are fictional. Configure the HTTPS address
+of your own server; https://relay.example.com is only a placeholder.
+
+1. Install Codex CLI with app-server daemon and proxy support, then sign in locally
+   with your account. The connector does not include OpenAI credentials.
+2. Build the project following README.md or use a verified distribution.
+   Windows: executable for your architecture. macOS 13 or later: universal app.
+   Linux: binary for your architecture.
+3. The administrator generates an invitation per device with codex-relay invite.
+   It expires after 15 minutes and can be used once; do not share permanent tokens.
+4. Open the connector, enter your server and invitation, find conversations, and
+   select one. Save to assign it the main alias.
+5. MCP tools and startup at login are optional.
+6. To share the local service with the desktop app, quit Codex and use
+   Open Codex with Relay. Keep the connector running.
+
+Clients need only outbound HTTPS connections; they do not require SSH or inbound
+ports. Conversation permissions are not expanded. The receiver does not approve
+actions on the user's behalf. Desktop transport approval requests are preserved
+for the local client to handle.
+
+Prefixes: [laptop] sends to the fictional device laptop; [ALL] sends to the
+authorized group. Configure device names and group members in your installation.
+Responses return to the source and do not create recursive message loops.
+
+If a conversation is busy, the receiver waits. Pending messages expire after
+7 days. If delivery is ambiguous after an interruption, review it before repeating
+an action. Full conversation history is not forwarded to the message server.
+
+Credentials, journals, databases, and sessions are private files belonging to the
+operator and each user; they are not distributed with this code and must not be
+committed to Git. Windows and macOS example builds have no developer signature
+or notarization; follow the device security policies.
+
+To update, quit the connector, replace the executable, and reopen it. Keep your
+local configuration and reopen Codex desktop from Relay.

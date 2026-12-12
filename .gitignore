@@ -1,0 +1,39 @@
+# Generated builds and local tool state
+/dist/
+/build/
+/target/
+/codex-relay
+*.exe
+*.app/
+*.zip
+*.tar.gz
+*.bundle
+__pycache__/
+*.py[cod]
+.cache/
+.DS_Store
+
+# Runtime state and deployment configuration
+/private/
+/data/
+/logs/
+/sessions/
+config.json
+.env
+.env.*
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# Credentials and certificate material
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
